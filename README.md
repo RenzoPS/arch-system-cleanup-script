@@ -1,0 +1,1 @@
+# arch-system-cleanup-script
